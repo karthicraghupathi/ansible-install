@@ -9,5 +9,5 @@ Installs ansible on a new machine to run playbooks.
 Run the following:
 
 ```
-./install_ubuntu
+sudo ./install_ubuntu
 ```
