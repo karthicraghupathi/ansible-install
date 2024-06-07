@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+
+if [[ $UID != 0 ]]; then
+    echo "Please run this script with sudo:"
+    echo "sudo $0 $*"
+    exit 1
+fi
+
+apt install -y --no-install-recommends build-essential software-properties-common plocate python3-pip python3-venv pipx
+add-apt-repository --yes --update ppa:ansible/ansible
+apt install ansible
